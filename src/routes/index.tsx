@@ -1,9 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Clapperboard, Code } from "lucide-react";
 import type { ReactNode } from "react";
 
-import lens from "@/assets/cinema-lens.jpg.asset.json";
-import mark from "@/assets/array-logo-mark.png.asset.json";
+import mark from "@/assets/array-mark.png.asset.json";
 import wordmark from "@/assets/array-logo-wordmark.png.asset.json";
 import desk from "@/assets/studio-desk.jpg.asset.json";
 import teamLoop from "@/assets/team-table-loop.mp4.asset.json";
@@ -38,6 +37,25 @@ const roles = [
   { role: "Director", does: "Shoots the videos and photos." },
   { role: "Editor", does: "Cuts and finishes what was shot." },
   { role: "Developer", does: "Builds websites, systems and automation." },
+];
+
+const addOns = [
+  {
+    tag: "+ Media",
+    icon: Clapperboard,
+    tile: "bg-bone text-bone-foreground",
+    title: "Nothing to post yet?",
+    text: "If your brand has no videos or photos to work with, we shoot and edit them.",
+    items: ["Video shoots", "Photo shoots", "Editing"],
+  },
+  {
+    tag: "+ Systems",
+    icon: Code,
+    tile: "bg-primary text-primary-foreground",
+    title: "A system, when it helps.",
+    text: "We build one when it will really help the brand grow, and we tell you when it won't.",
+    items: ["Websites", "Custom systems", "Automation"],
+  },
 ];
 
 const steps = [
@@ -239,34 +257,31 @@ function Index() {
           </p>
         </div>
 
-        <div className="relative mt-8 grid gap-4 md:grid-cols-2">
-          <article className="relative flex min-h-[320px] flex-col justify-end overflow-hidden rounded-3xl bg-card p-6 md:p-8">
-            <img
-              src={lens.url}
-              alt="Close-up of a cinema camera lens on set"
-              loading="lazy"
-              className="absolute inset-0 size-full object-cover"
-            />
-            <div className="absolute inset-0 bg-linear-to-t from-background via-background/40 to-transparent" />
-            <div className="relative">
-              <span className="font-mono text-xs text-primary">+ Media</span>
-              <h3 className="mt-3 font-display text-3xl font-light">Nothing to post yet?</h3>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-foreground/80">
-                If your brand has no videos or photos to work with, we shoot and edit them.
+        <div className="relative mt-8 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-2">
+          {addOns.map((a) => (
+            <article key={a.tag} className="flex flex-col bg-background p-6 md:p-8">
+              <div className="flex items-center justify-between">
+                <span className={`grid size-12 place-items-center rounded-2xl ${a.tile}`}>
+                  <a.icon className="size-5" strokeWidth={1.75} />
+                </span>
+                <span className="font-mono text-xs text-primary">{a.tag}</span>
+              </div>
+              <h3 className="mt-10 font-display text-3xl font-light">{a.title}</h3>
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
+                {a.text}
               </p>
-            </div>
-          </article>
-
-          <article className="flex min-h-[320px] flex-col justify-between rounded-3xl border border-border bg-emerald-deep/40 p-6 md:p-8">
-            <span className="font-mono text-xs text-primary">+ Systems</span>
-            <div>
-              <h3 className="font-display text-3xl font-light">A system, when it helps.</h3>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-foreground/75">
-                A website, a custom system or an automation. We build one when it will really
-                help the brand grow, and we tell you when it won't.
-              </p>
-            </div>
-          </article>
+              <ul className="mt-8 flex flex-wrap gap-2">
+                {a.items.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full border border-border px-3 py-1 text-xs text-foreground/80"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
         </div>
       </section>
 
