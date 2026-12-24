@@ -1,5 +1,5 @@
 import type { SiteContent } from "@/content";
-import { getCanonicalUrl, ogImageUrl, siteUrl } from "@/lib/site";
+import { getCanonicalUrl, ogImageUrl, siteName, siteUrl } from "@/lib/site";
 
 const ARABIC_FONTS_URL =
   "https://fonts.googleapis.com/css2?family=Alexandria:wght@200..500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap";
@@ -24,7 +24,11 @@ export function buildLandingHead(content: SiteContent) {
     meta: [
       { title: content.meta.title },
       { name: "description", content: content.meta.description },
-      { property: "og:site_name", content: "ARRAY" },
+      {
+        name: "robots",
+        content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      },
+      { property: "og:site_name", content: siteName },
       { property: "og:url", content: canonicalUrl },
       { property: "og:title", content: content.meta.title },
       { property: "og:description", content: content.meta.description },

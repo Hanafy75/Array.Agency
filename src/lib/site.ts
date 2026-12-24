@@ -3,6 +3,20 @@ import type { Locale } from "@/content/types";
 /** Canonical production origin (no trailing slash). */
 export const siteUrl = "https://array-agency.vercel.app";
 
+/** Canonical brand name used in metadata and structured data. */
+export const siteName = "ARRAY Agency";
+
+/** Known brand name variations for search engines and answer engines. */
+export const brandAlternateNames: readonly string[] = [
+  "ARRAY",
+  "array-agency",
+  "ARRAY Marketing Agency",
+  "وكالة ARRAY",
+];
+
+/** Official social profile URLs emitted as Schema.org `sameAs` links when populated. */
+export const socialProfiles: readonly string[] = [];
+
 /** Default OpenGraph / Twitter preview image URL. */
 export const ogImageUrl = `${siteUrl}/og-image.png`;
 

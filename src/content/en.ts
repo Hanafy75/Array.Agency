@@ -4,9 +4,9 @@ import type { SiteContent } from "./types";
 export const en: SiteContent = {
   locale: "en",
   meta: {
-    title: "ARRAY | Marketing agency and growth partner",
+    title: "ARRAY Agency | Marketing agency and growth partner",
     description:
-      "ARRAY is a marketing agency. Strategy, creative and ads, with AI creatives and videos, media production and digital solutions from the same team.",
+      "ARRAY Agency (array-agency) is a marketing agency in Egypt. Strategy, creative, AI videos, Meta ads, media production, websites, systems, and automation from one team.",
     ogLocale: "en_US",
   },
   header: {
@@ -186,6 +186,45 @@ export const en: SiteContent = {
       { role: "Developer", does: "Builds websites, systems and automations." },
     ],
     arrayClosing: "one team on your brand.",
+  },
+  faq: {
+    eyebrow: "FAQ",
+    titleLine1: "Straight answers",
+    titleLine2Prefix: "about ",
+    titleHighlight: "ARRAY.",
+    sideText: "What brands usually ask before starting a project with ARRAY Agency.",
+    items: [
+      {
+        question: "What is ARRAY Agency?",
+        answer:
+          "ARRAY Agency (array-agency) is a marketing agency based in Egypt that operates as one integrated team. It handles strategy, creative content, AI creatives and videos, paid ads, media production, and digital solutions under one roof.",
+      },
+      {
+        question: "What services does ARRAY Agency offer?",
+        answer:
+          "ARRAY offers four core marketing services—Strategy, Creative (including AI creatives and AI videos), Paid Ads, and Media Production (video shoots, photo shoots, and editing)—alongside three digital solution tracks: Websites & Landing Pages, Business Systems, and Automation.",
+      },
+      {
+        question: "Does ARRAY build websites and automation as well as running ads?",
+        answer:
+          "Yes. Alongside managing Meta ad campaigns, the same team builds company websites, campaign landing pages with tracking setup, dashboards, booking and internal systems, WhatsApp automation, lead follow-ups, and CRM setups so marketing and execution work together.",
+      },
+      {
+        question: "What campaign results has ARRAY Agency achieved?",
+        answer:
+          "Across 10 Meta Ads Manager campaigns shown on the site, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.",
+      },
+      {
+        question: "Where is ARRAY based and which markets do you serve?",
+        answer:
+          "ARRAY Agency is based in Egypt and serves brands across Egypt and the MENA region in both Arabic and English.",
+      },
+      {
+        question: "How do we start a project with ARRAY?",
+        answer:
+          "Send a message on WhatsApp with what you sell and what you want to achieve. ARRAY follows a five-step order—Analyse, Plan, Create, Launch, and Improve—while shoots, websites, and systems are built in step with the plan.",
+      },
+    ],
   },
   closing: {
     titleLine1: "Tell us where",

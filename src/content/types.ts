@@ -44,6 +44,12 @@ export interface TeamRole {
   readonly does: string;
 }
 
+/** A single question-and-answer pair rendered in the visible FAQ and FAQPage JSON-LD. */
+export interface FaqItem {
+  readonly question: string;
+  readonly answer: string;
+}
+
 /** Formatting strings for a campaign goal type. */
 export interface GoalCopy {
   readonly badge: string;
@@ -151,6 +157,14 @@ export interface SiteContent {
     readonly markText: string;
     readonly roles: readonly TeamRole[];
     readonly arrayClosing: string;
+  };
+  readonly faq: {
+    readonly eyebrow: string;
+    readonly titleLine1: string;
+    readonly titleLine2Prefix: string;
+    readonly titleHighlight: string;
+    readonly sideText: string;
+    readonly items: readonly FaqItem[];
   };
   readonly closing: {
     readonly titleLine1: string;
