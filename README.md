@@ -32,3 +32,10 @@ npm run lint     # Run ESLint
 - Campaign results data and computed totals: `src/lib/results.ts`
 - User-facing copy: `src/content/en.ts` and `src/content/ar.ts` (typed by `src/content/types.ts`)
 - Original project brief: `docs/brief.md`
+
+## Deploy (Vercel)
+
+1. Import the GitHub repository in Vercel.
+2. Leave the framework detection as-is (or choose **Other**).
+3. Use `npm run build` as the build command and `npm install` as the install command, with no output-directory override (Nitro writes the Vercel Build Output automatically).
+4. Ensure Node.js 22+ is selected in the project settings.
