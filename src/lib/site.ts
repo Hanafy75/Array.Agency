@@ -1,5 +1,15 @@
 import type { Locale } from "@/content/types";
 
+/** Supported social profile keys for footer links and Schema.org `sameAs`. */
+export type SocialPlatform = "instagram" | "facebook" | "tiktok";
+
+/** Social profile entry shared by the footer UI and structured data. */
+export interface SocialLink {
+  readonly id: SocialPlatform;
+  readonly label: string;
+  readonly url: string;
+}
+
 /** Canonical production origin (no trailing slash). */
 export const siteUrl = "https://array-agency.vercel.app";
 
@@ -14,8 +24,22 @@ export const brandAlternateNames: readonly string[] = [
   "وكالة ARRAY",
 ];
 
-/** Official social profile URLs emitted as Schema.org `sameAs` links when populated. */
-export const socialProfiles: readonly string[] = [];
+/** Official social profile links rendered in the footer. */
+export const socialLinks: readonly SocialLink[] = [
+  {
+    id: "instagram",
+    label: "Instagram",
+    url: "https://www.instagram.com/arrayagency_/",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    url: "https://www.facebook.com/share/1Ce7JLxji5/",
+  },
+];
+
+/** Official social profile URLs emitted as Schema.org `sameAs` links. */
+export const socialProfiles: readonly string[] = socialLinks.map((item) => item.url);
 
 /** Default OpenGraph / Twitter preview image URL. */
 export const ogImageUrl = `${siteUrl}/og-image.png`;

@@ -71,11 +71,17 @@ describe("SEO metadata", () => {
     for (const locale of ["en", "ar"] as const) {
       const schema = buildLandingSchema(getContent(locale));
       const parsed = JSON.parse(serializeJsonLd(schema)) as {
-        "@graph": Array<{ "@type": string; mainEntity?: unknown[] }>;
+        "@graph": Array<{ "@type": string; mainEntity?: unknown[]; sameAs?: string[] }>;
       };
       const types = parsed["@graph"].map((node) => node["@type"]);
 
       expect(types).toEqual(["ProfessionalService", "WebSite", "WebPage", "FAQPage"]);
+
+      const orgNode = parsed["@graph"].find((node) => node["@type"] === "ProfessionalService");
+      expect(orgNode?.sameAs).toEqual([
+        "https://www.instagram.com/arrayagency_/",
+        "https://www.facebook.com/share/1Ce7JLxji5/",
+      ]);
 
       const faqNode = parsed["@graph"].find((node) => node["@type"] === "FAQPage");
       expect(faqNode?.mainEntity).toHaveLength(6);
