@@ -32,9 +32,9 @@
  */
 
 @theme inline {
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Outfit", "DM Sans", ui-sans-serif, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-sans: var(--font-sans-family);
+  --font-display: var(--font-display-family);
+  --font-mono: var(--font-mono-family);
   --color-bone: var(--bone);
   --color-bone-foreground: var(--bone-foreground);
   --color-ember: var(--ember);
@@ -84,6 +84,9 @@
 
 :root {
   color-scheme: dark;
+  --font-sans-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display-family: "Outfit", "DM Sans", ui-sans-serif, sans-serif;
+  --font-mono-family: "JetBrains Mono", ui-monospace, monospace;
   --radius: 1.25rem;
   --background: oklch(0.155 0.022 168);
   --foreground: oklch(0.95 0.014 92);
@@ -128,6 +131,12 @@
   --sidebar-ring: var(--ring);
 }
 
+:root:lang(ar) {
+  --font-sans-family: "IBM Plex Sans Arabic", "DM Sans", ui-sans-serif, sans-serif;
+  --font-display-family: "Alexandria", "Outfit", ui-sans-serif, sans-serif;
+  --font-mono-family: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace;
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
@@ -143,6 +152,10 @@
   html {
     scroll-behavior: smooth;
   }
+
+  :lang(ar) em {
+    font-style: normal;
+  }
 }
 
 @utility display {
@@ -151,6 +164,12 @@
   text-transform: uppercase;
   letter-spacing: -0.035em;
   line-height: 0.95;
+
+  &:lang(ar) {
+    letter-spacing: 0;
+    text-transform: none;
+    line-height: 1.25;
+  }
 }
 
 @utility eyebrow {
@@ -158,4 +177,9 @@
   font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+
+  &:lang(ar) {
+    letter-spacing: 0;
+    text-transform: none;
+  }
 }
