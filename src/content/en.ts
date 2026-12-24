@@ -1,0 +1,202 @@
+import type { SiteContent } from "./types";
+
+/** English landing page copy. */
+export const en: SiteContent = {
+  locale: "en",
+  meta: {
+    title: "ARRAY | Marketing agency and growth partner",
+    description:
+      "ARRAY is a marketing agency. Strategy, creative and ads, with AI creatives and videos, media production and digital solutions from the same team.",
+    ogLocale: "en_US",
+  },
+  header: {
+    homeAria: "ARRAY home",
+    nav: [
+      { label: "Results", href: "#results" },
+      { label: "Marketing", href: "#services" },
+      { label: "Digital solutions", href: "#digital" },
+      { label: "How we work", href: "#process" },
+      { label: "Why ARRAY", href: "#story" },
+    ],
+    langSwitchLabel: "عربي",
+    langSwitchHref: "/ar",
+    cta: "Start a project",
+    menuLabel: "Menu",
+    closeMenuLabel: "Close",
+  },
+  hero: {
+    eyebrow: "ARRAY · Marketing agency",
+    titleLine1: "Your growth",
+    titleEmphasis: "partner.",
+    description:
+      "We set the strategy, make the creative and run the ads that grow your brand. Media production and digital solutions come from the same team.",
+    primaryCta: "Start a project",
+    secondaryCta: "What we do",
+    cardEyebrow: "From our campaigns",
+    cardFooter: "See the Ads Manager screenshots",
+  },
+  strip: {
+    marketingLabel: "Marketing",
+    marketingItems: ["Strategy", "Creative", "Paid ads", "Media production"],
+    digitalLabel: "Digital",
+    digitalItems: ["Websites", "Systems", "Automation"],
+  },
+  results: {
+    eyebrow: "Results",
+    titleLine1: "Numbers straight",
+    titleLine2Prefix: "from ",
+    titleHighlight: "Ads Manager.",
+    titleLine2Suffix: "",
+    sideText: "Ten Meta campaigns we ran for our clients, shown exactly the way Meta reports them.",
+    totalsLabels: {
+      conversations: "Conversations started",
+      leads: "Website leads",
+      lowestCost: "Lowest cost per conversation",
+      count: "Campaigns shown below",
+    },
+    metaCampaign: "Meta campaign",
+    showAll: "See all 10 campaigns",
+    showFewer: "Show fewer",
+    goals: {
+      messages: {
+        badge: "Messages",
+        unit: "conversations started",
+        per: (cost) => `${cost} per conversation`,
+      },
+      leads: {
+        badge: "Leads",
+        unit: "website leads",
+        per: (cost) => `${cost} per lead`,
+      },
+    },
+    money: (amount) => `EGP ${amount}`,
+    spent: (amount) => `${amount} spent`,
+    reach: (amount) => `${amount} people reached`,
+    screenshotAlt: (count, unit, cost) => `Ads Manager screenshot: ${count} ${unit}, ${cost}`,
+  },
+  marketing: {
+    eyebrow: "Marketing",
+    titleLine1: "Marketing",
+    titleLine2Prefix: "comes ",
+    titleHighlight: "first.",
+    sideText: "Four things we do for every brand we work with. They are the reason people hire us.",
+    cards: [
+      {
+        tag: "01 · Strategy",
+        tone: "bone",
+        title: "A plan before anything else.",
+        text: "We look at your brand, your market and your competitors, then agree with you on what to do and what it should achieve.",
+      },
+      {
+        tag: "02 · Creative",
+        tone: "card",
+        title: "Content made for your customers.",
+        text: "Designs, copy, AI creatives and AI videos, made for the places your customers already spend their time.",
+      },
+      {
+        tag: "03 · Paid ads",
+        tone: "ember",
+        title: "Ads we keep adjusting.",
+        text: "We launch the campaigns, watch what they bring in and move the budget to what works.",
+      },
+      {
+        tag: "04 · Media production",
+        tone: "emerald",
+        title: "Shot for your campaigns.",
+        text: "We shoot and edit the videos and photos your ads and content run on.",
+        chips: ["Video shoots", "Photo shoots", "Editing"],
+      },
+    ],
+  },
+  digital: {
+    eyebrow: "Digital solutions",
+    titleLine1: "The tools behind",
+    titleLine2Prefix: "your ",
+    titleHighlight: "marketing.",
+    sideText:
+      "Most agencies stop at the ad. We also build the website it lands on and the systems that handle the customers it brings in.",
+    items: [
+      {
+        icon: "globe",
+        tag: "01 · Web",
+        tile: "bg-bone text-bone-foreground",
+        title: "Websites & landing pages.",
+        text: "Fast pages built around one goal: turning the visitors our ads bring into messages, leads and orders.",
+        chips: ["Company websites", "Campaign landing pages", "Tracking setup"],
+      },
+      {
+        icon: "dashboard",
+        tag: "02 · Systems",
+        tile: "bg-primary text-primary-foreground",
+        title: "Business systems.",
+        text: "Dashboards, booking and internal tools shaped around how your business already works.",
+        chips: ["Dashboards", "Booking systems", "Internal tools"],
+      },
+      {
+        icon: "workflow",
+        tag: "03 · Automation",
+        tile: "bg-ember text-ember-foreground",
+        title: "Automation.",
+        text: "WhatsApp replies, lead routing and follow-ups that run on their own, so no customer is left waiting.",
+        chips: ["WhatsApp automation", "Lead follow-up", "CRM setup"],
+      },
+    ],
+    footerNote:
+      "Built by the same team that runs your marketing, so the site, the ads and the tracking work together.",
+    cta: "Talk about a project",
+  },
+  process: {
+    eyebrow: "How we work",
+    titleLine1: "Five steps,",
+    titleLine2Prefix: "in ",
+    titleHighlight: "this order.",
+    sideText:
+      "We don't make content before there is a plan, and we don't spend on ads before the content is right.",
+    steps: [
+      {
+        name: "Analyse",
+        text: "We study your brand, your market and the people you want to reach.",
+      },
+      { name: "Plan", text: "One strategy: what to say, where to say it and what to spend." },
+      { name: "Create", text: "We make the creatives and content the plan calls for." },
+      { name: "Launch", text: "The campaigns go live on the channels we chose together." },
+      { name: "Improve", text: "We read the results and change what isn't working." },
+    ],
+    alongside: {
+      tag: "Alongside",
+      title: "Shoot and build",
+      text: "Shoots, websites and systems are built in step with the plan.",
+    },
+  },
+  story: {
+    eyebrow: "Why “Array”",
+    titleLine1: "An array is many parts",
+    titleLine2Prefix: "that make ",
+    titleHighlight: "one thing.",
+    markLabel: "Our mark",
+    markAlt: "The ARRAY mark: a letter A made of two strokes",
+    markTitle: "Two strokes, one letter.",
+    markText: "Each of us has a different job. All of us work on the same brand: yours.",
+    roles: [
+      { role: "Strategist", does: "Studies your market and writes the plan." },
+      { role: "Designer", does: "Makes the creatives and content, by hand and with AI." },
+      { role: "Media buyer", does: "Runs the ads and reads the numbers." },
+      { role: "Director", does: "Shoots the videos and photos." },
+      { role: "Editor", does: "Cuts and finishes what was shot." },
+      { role: "Developer", does: "Builds websites, systems and automations." },
+    ],
+    arrayClosing: "one team on your brand.",
+  },
+  closing: {
+    titleLine1: "Tell us where",
+    titleLine2Prefix: "your brand ",
+    titleEmphasis: "is today.",
+    text: "Send us a message with what you sell and what you want to reach. We'll reply with how we would start.",
+    cta: "Message us on WhatsApp",
+  },
+  footer: {
+    tagline: "A marketing agency with digital solutions, based in Egypt.",
+    whatsappLabel: "WhatsApp",
+    copyright: (year) => `© ${year} ARRAY`,
+  },
+};
