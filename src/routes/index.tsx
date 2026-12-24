@@ -10,7 +10,7 @@ import { whatsappUrl } from "@/lib/site";
 
 const title = "ARRAY | Marketing agency and growth partner";
 const description =
-  "ARRAY is a marketing agency. We set the strategy, make the creative and run the ads, and we shoot media or build systems when your brand needs them.";
+  "ARRAY is a marketing agency. Strategy, creative and ads, with AI creatives and videos, media production and digital solutions from the same team.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,33 +27,33 @@ export const Route = createFileRoute("/")({
 });
 
 const core = ["Strategy", "Creative", "Ads"];
-const extras = ["Media", "Systems"];
+const extras = ["Media", "Digital solutions"];
 
 const roles = [
   { role: "Strategist", does: "Studies your market and writes the plan." },
-  { role: "Designer", does: "Makes the creatives and the content." },
+  { role: "Designer", does: "Makes the creatives and content, by hand and with AI." },
   { role: "Media buyer", does: "Runs the ads and reads the numbers." },
   { role: "Director", does: "Shoots the videos and photos." },
   { role: "Editor", does: "Cuts and finishes what was shot." },
-  { role: "Developer", does: "Builds websites, systems and automation." },
+  { role: "Developer", does: "Builds websites and digital solutions." },
 ];
 
 const addOns = [
   {
-    tag: "+ Media",
+    tag: "04 · Media",
     icon: Clapperboard,
     tile: "bg-bone text-bone-foreground",
-    title: "Nothing to post yet?",
-    text: "If your brand has no videos or photos to work with, we shoot and edit them.",
+    title: "Media production.",
+    text: "We shoot and edit the videos and photos your campaigns run on.",
     items: ["Video shoots", "Photo shoots", "Editing"],
   },
   {
-    tag: "+ Systems",
+    tag: "05 · Digital solutions",
     icon: Code,
     tile: "bg-primary text-primary-foreground",
-    title: "A system, when it helps.",
-    text: "We build one when it will really help the brand grow, and we tell you when it won't.",
-    items: ["Websites", "Custom systems", "Automation"],
+    title: "Digital solutions.",
+    text: "Websites and tools built around how your brand sells and works.",
+    items: ["Websites", "Landing pages", "Business tools"],
   },
 ];
 
@@ -159,8 +159,8 @@ function Index() {
             </h1>
             <div className="mt-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
               <p className="max-w-md text-[0.95rem] leading-relaxed text-foreground/80">
-                We set the strategy, make the creative and run the ads that grow your brand. If
-                you're missing the media or the system behind it, we shoot it and build it too.
+                We set the strategy, make the creative and run the ads that grow your brand. Media
+                production and digital solutions come from the same team.
               </p>
               <div className="flex flex-wrap items-center gap-3">
                 <StartButton tone="bone">Start a project</StartButton>
@@ -188,7 +188,7 @@ function Index() {
         {extras.map((d) => (
           <li key={d} className="eyebrow flex items-center gap-6 text-muted-foreground">
             <span aria-hidden className="hidden size-1 rounded-full bg-border sm:block" />
-            + {d} if needed
+            {d}
           </li>
         ))}
       </ul>
@@ -231,8 +231,8 @@ function Index() {
             <div>
               <h3 className="font-display text-3xl font-light">Content made for your customers.</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Ideas, designs and words made for the places your customers already spend their
-                time.
+                Designs, copy, AI creatives and AI videos, made for the places your customers
+                already spend their time.
               </p>
             </div>
           </article>
@@ -250,9 +250,9 @@ function Index() {
         </div>
 
         <div className="relative mt-16 max-w-xl">
-          <p className="eyebrow text-primary">Only if you need it</p>
+          <p className="eyebrow text-primary">Also from our team</p>
           <p className="mt-4 font-display text-2xl font-light sm:text-3xl">
-            Some brands are missing a piece. We can fill it without sending you to someone else.
+            Media and digital solutions, made by the people who run your marketing.
           </p>
         </div>
 
@@ -312,10 +312,10 @@ function Index() {
             </li>
           ))}
           <li className="bg-card p-6 sm:p-8">
-            <span className="font-mono text-xs text-ember">+ if needed</span>
-            <h3 className="mt-8 font-display text-3xl font-light">Shoot or build</h3>
+            <span className="font-mono text-xs text-ember">Alongside</span>
+            <h3 className="mt-8 font-display text-3xl font-light">Shoot and build</h3>
             <p className="mt-2 max-w-[16rem] text-sm leading-relaxed text-muted-foreground">
-              A shoot when there is no media. A website or system when the plan depends on one.
+              Shoots, edits and digital solutions are made in step with the plan.
             </p>
           </li>
         </ol>
@@ -376,10 +376,10 @@ function Index() {
       <section className="relative mx-auto max-w-6xl px-5 sm:px-6">
         <dl className="grid grid-cols-2 gap-y-8 border-y border-border py-10 md:grid-cols-4">
           {[
-            ["3", "Things we always do"],
-            ["2", "Things we add if needed"],
+            ["5", "Services"],
+            ["3", "Of them are marketing"],
             ["1", "Team doing all of it"],
-            ["0", "Services sold that you don't need"],
+            ["0", "Handoffs to other agencies"],
           ].map(([n, label], i) => (
             <div key={label} className="flex flex-col-reverse gap-1 pr-4">
               <dt className="text-sm text-muted-foreground">{label}</dt>
