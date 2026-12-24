@@ -109,6 +109,7 @@
   --ember: oklch(0.66 0.185 40);
   --ember-foreground: oklch(0.98 0.01 90);
   --emerald-deep: oklch(0.36 0.085 162);
+  --pattern-grid: linear-gradient(to right, color-mix(in oklab, var(--foreground) 5%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in oklab, var(--foreground) 5%, transparent) 1px, transparent 1px);
   --gradient-glow: radial-gradient(60% 50% at 15% 0%, color-mix(in oklab, var(--emerald-deep) 55%, transparent), transparent 70%);
   --gradient-ember: radial-gradient(45% 40% at 100% 100%, color-mix(in oklab, var(--ember) 22%, transparent), transparent 70%);
   --shadow-soft: 0 30px 80px -40px oklch(0 0 0 / 70%);

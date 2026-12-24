@@ -1,5 +1,5 @@
-// Site-wide contact details. Set whatsappNumber (digits only, with country code) once known.
-export const whatsappNumber = "";
+// Site-wide contact details. whatsappNumber is digits only, with country code (Egypt, 20).
+export const whatsappNumber = "201124832394";
 
 const greeting = "Hi ARRAY, I'd like to start a project.";
 

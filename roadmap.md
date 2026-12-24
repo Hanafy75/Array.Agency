@@ -1,1 +1,2 @@
-- [x] Turn the top photo into a short looping background video
+- [x] Turn the top photo into a short looping background video (later removed at the user's request)
+- [x] Add the client results section and the WhatsApp number
