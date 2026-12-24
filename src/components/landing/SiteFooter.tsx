@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import wordmark from "@/assets/array-logo-wordmark.png.asset.json";
+import wordmarkUrl from "@/assets/brand/array-wordmark.png";
 import type { SiteContent } from "@/content";
 import { getWhatsappUrl } from "@/lib/site";
 
@@ -18,7 +18,7 @@ export function SiteFooter({ content }: SiteFooterProps) {
     <footer className="mx-auto max-w-6xl border-t border-border px-6 py-10">
       <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
         <div>
-          <img src={wordmark.url} alt="ARRAY" loading="lazy" className="h-3.5 w-auto opacity-90" />
+          <img src={wordmarkUrl} alt="ARRAY" loading="lazy" className="h-3.5 w-auto opacity-90" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
             {footer.tagline}
           </p>

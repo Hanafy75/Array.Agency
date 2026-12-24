@@ -2,8 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
-import wordmark from "@/assets/array-logo-wordmark.png.asset.json";
 import markUrl from "@/assets/brand/array-mark.png";
+import wordmarkUrl from "@/assets/brand/array-wordmark.png";
 import type { SiteContent } from "@/content";
 
 import { StartButton } from "./StartButton";
@@ -24,7 +24,7 @@ export function SiteHeader({ content }: SiteHeaderProps) {
       <div className="flex items-center justify-between gap-3">
         <a href="#top" className="flex shrink-0 items-center gap-2.5" aria-label={header.homeAria}>
           <img src={markUrl} alt="" className="h-8 w-auto" />
-          <img src={wordmark.url} alt="ARRAY" className="h-3.5 w-auto" />
+          <img src={wordmarkUrl} alt="ARRAY" className="h-3.5 w-auto" />
         </a>
 
         <nav className="hidden items-center gap-1 rounded-full border border-border bg-background/40 p-1 text-xs backdrop-blur-md lg:flex">

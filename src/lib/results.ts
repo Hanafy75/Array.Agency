@@ -1,15 +1,15 @@
 // Campaign results taken from the Ads Manager screenshots the client supplied.
 // Figures are copied from the screenshots.
-import r01 from "@/assets/result-01.jpg.asset.json";
-import r02 from "@/assets/result-02.jpg.asset.json";
-import r03 from "@/assets/result-03.jpg.asset.json";
-import r04 from "@/assets/result-04.jpg.asset.json";
-import r05 from "@/assets/result-05.jpg.asset.json";
-import r06 from "@/assets/result-06.jpg.asset.json";
-import r07 from "@/assets/result-07.jpg.asset.json";
-import r08 from "@/assets/result-08.jpg.asset.json";
-import r09 from "@/assets/result-09.jpg.asset.json";
-import r10 from "@/assets/result-10.jpg.asset.json";
+import r01 from "@/assets/results/result-01.jpg";
+import r02 from "@/assets/results/result-02.jpg";
+import r03 from "@/assets/results/result-03.jpg";
+import r04 from "@/assets/results/result-04.jpg";
+import r05 from "@/assets/results/result-05.jpg";
+import r06 from "@/assets/results/result-06.jpg";
+import r07 from "@/assets/results/result-07.jpg";
+import r08 from "@/assets/results/result-08.jpg";
+import r09 from "@/assets/results/result-09.jpg";
+import r10 from "@/assets/results/result-10.jpg";
 
 /** Optimization goal reported by Meta Ads Manager. */
 export type CampaignGoal = "messages" | "leads";
@@ -37,7 +37,7 @@ export interface ResultTotals {
 /** Meta campaigns ordered with the strongest three featured first. */
 export const campaignResults: readonly CampaignResult[] = [
   {
-    image: r06.url,
+    image: r06,
     width: 868,
     height: 708,
     goal: "messages",
@@ -47,7 +47,7 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 622365,
   },
   {
-    image: r05.url,
+    image: r05,
     width: 921,
     height: 834,
     goal: "leads",
@@ -57,7 +57,7 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 110593,
   },
   {
-    image: r07.url,
+    image: r07,
     width: 731,
     height: 687,
     goal: "messages",
@@ -67,9 +67,9 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 447622,
   },
   {
-    image: r04.url,
+    image: r04,
     width: 1008,
-    height: 1088,
+    height: 1280,
     goal: "leads",
     count: 124,
     costPerResult: 21.13,
@@ -77,7 +77,7 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 22716,
   },
   {
-    image: r08.url,
+    image: r08,
     width: 828,
     height: 662,
     goal: "messages",
@@ -87,7 +87,7 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 247996,
   },
   {
-    image: r10.url,
+    image: r10,
     width: 858,
     height: 827,
     goal: "leads",
@@ -97,9 +97,9 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 60122,
   },
   {
-    image: r03.url,
+    image: r03,
     width: 981,
-    height: 973,
+    height: 1280,
     goal: "messages",
     count: 2847,
     costPerResult: 3.97,
@@ -107,7 +107,7 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 110187,
   },
   {
-    image: r09.url,
+    image: r09,
     width: 1169,
     height: 1089,
     goal: "leads",
@@ -117,9 +117,9 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 18383,
   },
   {
-    image: r02.url,
+    image: r02,
     width: 849,
-    height: 1082,
+    height: 1280,
     goal: "leads",
     count: 81,
     costPerResult: 73.6,
@@ -127,9 +127,9 @@ export const campaignResults: readonly CampaignResult[] = [
     reach: 41005,
   },
   {
-    image: r01.url,
+    image: r01,
     width: 999,
-    height: 1037,
+    height: 1280,
     goal: "leads",
     count: 56,
     costPerResult: 52.06,
