@@ -4,7 +4,6 @@ import type { ReactNode } from "react";
 
 import mark from "@/assets/array-mark.png.asset.json";
 import wordmark from "@/assets/array-logo-wordmark.png.asset.json";
-import desk from "@/assets/studio-desk.jpg.asset.json";
 import teamLoop from "@/assets/team-table-loop.mp4.asset.json";
 import team from "@/assets/team-table.jpg.asset.json";
 import { whatsappUrl } from "@/lib/site";
@@ -331,15 +330,17 @@ function Index() {
         </h2>
 
         <div className="mt-12 grid gap-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <div className="relative min-h-[380px] overflow-hidden rounded-3xl bg-card">
+          <div className="flex min-h-[380px] flex-col justify-between rounded-3xl bg-emerald-deep/50 p-6 sm:p-8">
+            <p className="font-mono text-xs text-muted-foreground">Our mark</p>
             <img
-              src={desk.url}
-              alt="A desk with a laptop, phone and sketchbook of website wireframes"
+              src={mark.url}
+              alt="The ARRAY mark: a letter A made of two strokes"
               loading="lazy"
-              className="absolute inset-0 size-full object-cover"
+              className="mx-auto my-10 h-40 w-auto sm:h-52"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-background/90 to-transparent p-6 pt-20">
-              <p className="max-w-xs text-sm leading-relaxed text-foreground/85">
+            <div>
+              <p className="font-display text-2xl font-light">Two strokes, one letter.</p>
+              <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
                 Each of us has a different job. All of us work on the same brand: yours.
               </p>
             </div>
