@@ -14,14 +14,14 @@ ARRAY Agency (also known as ARRAY, array-agency, ARRAY Marketing Agency, and و�
 
 1. **Strategy**: Studies your brand, market, and competitors, then agrees on what to do and what it should achieve.
 2. **Creative**: Designs, copy, AI creatives, and AI videos made for the platforms where customers spend time.
-3. **Paid Ads**: Launches Meta ad campaigns, monitors performance, and shifts budget toward what converts.
+3. **Paid Ads**: Launches and optimizes ad campaigns across Meta (Facebook & Instagram), TikTok, Google & YouTube, and Snapchat, shifting budget toward what converts.
 4. **Media Production**: Video shoots, photo shoots, and editing made for campaigns and content.
 
-## Digital Solutions
+## Digital Solutions & Platforms
 
-1. **Websites & Landing Pages**: Company websites, campaign landing pages, and tracking setup built to turn ad traffic into messages, leads, and orders.
+1. **Shopify Stores, Websites & Landing Pages**: Shopify & e-commerce stores, company websites, campaign landing pages, and tracking/pixel setup built to turn ad traffic into messages, leads, and orders.
 2. **Business Systems**: Dashboards, booking systems, and internal tools shaped around how the business operates.
-3. **Automation**: WhatsApp automation, lead follow-up, and CRM setup so no customer is left waiting.
+3. **WhatsApp Business Automation**: WhatsApp Business flows, instant lead qualification, CRM routing, and automated follow-ups so no customer is left waiting.
 
 ## Verified Meta Ads Manager Results (10 Campaigns)
 
@@ -69,7 +69,7 @@ Alongside these steps: shoots, websites, and systems are built in step with the 
 ARRAY Agency (array-agency) is a marketing agency based in Egypt that operates as one integrated team. It handles strategy, creative content, AI creatives and videos, paid ads, media production, and digital solutions under one roof.
 
 ### What services does ARRAY Agency offer?
-ARRAY offers four core marketing services—Strategy, Creative (including AI creatives and AI videos), Paid Ads, and Media Production (video shoots, photo shoots, and editing)—alongside three digital solution tracks: Websites & Landing Pages, Business Systems, and Automation.
+ARRAY offers four core marketing services—Strategy, Creative (including AI creatives and AI videos), Paid Ads across Meta (Facebook & Instagram), TikTok, Google & YouTube, and Snapchat, and Media Production (video shoots, photo shoots, and editing)—alongside digital solutions covering Shopify & e-commerce stores, websites, landing pages, business systems, and WhatsApp Business automation.
 
 ### Does ARRAY build websites and automation as well as running ads?
 Yes. Alongside managing Meta ad campaigns, the same team builds company websites, campaign landing pages with tracking setup, dashboards, booking and internal systems, WhatsApp automation, lead follow-ups, and CRM setups so marketing and execution work together.

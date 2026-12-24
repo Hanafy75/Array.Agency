@@ -41,6 +41,41 @@ export const ar: SiteContent = {
     digitalLabel: "الحلول الرقمية",
     digitalItems: ["المواقع", "الأنظمة", "الأتمتة"],
   },
+  platforms: {
+    eyebrow: "المنصات ومسار النمو",
+    titleLine1: "كل القنوات في",
+    titleLine2Prefix: "",
+    titleHighlight: "نظام واحد.",
+    sideText:
+      "ندير إعلاناتك على المنصات التي يتصفحها عملاؤك يوميًا، ثم نربط كل نقرة بمتجرك وواتساب والمبيعات الفعلية.",
+    trafficLabel: "مصادر الزيارات",
+    trafficSources: [
+      { key: "youtube", name: "YouTube" },
+      { key: "instagram", name: "Instagram" },
+      { key: "tiktok", name: "TikTok" },
+      { key: "facebook", name: "Facebook" },
+      { key: "google", name: "Google Ads" },
+      { key: "snapchat", name: "Snapchat" },
+    ],
+    storeStage: {
+      tag: "01 · المتجر والهبوط",
+      title: "مصمّم لتحويل النقرات.",
+      items: ["متاجر Shopify والتجارة الإلكترونية", "صفحات هبوط للحملات", "إعداد التتبع والبيكسل"],
+    },
+    conversationsStage: {
+      tag: "02 · المحادثات",
+      title: "لا عميل ينتظر بلا رد.",
+      items: ["مسارات WhatsApp Business", "تأهيل فوري للعملاء", "توجيه العملاء والمتابعة عبر CRM"],
+    },
+    scaleStage: {
+      tag: "03 · النمو والتوسّع",
+      title: "نتائج مقاسة بدقة.",
+      conversationsLabel: "محادثة بدأت",
+      leadsLabel: "عميل محتمل من الموقع",
+      lowestCostLabel: "أقل تكلفة للمحادثة",
+      proofLink: "شاهد إثبات Ads Manager",
+    },
+  },
   results: {
     eyebrow: "النتائج",
     titleLine1: "أرقام حقيقية",
@@ -98,6 +133,7 @@ export const ar: SiteContent = {
         tone: "ember",
         title: "إعلانات نتابع تحسينها.",
         text: "نطلق الحملات، ونراقب ما تحققه، ونوجّه الميزانية نحو ما ينجح.",
+        chips: ["Meta", "TikTok", "Google", "Snapchat"],
       },
       {
         tag: "04 · الإنتاج المرئي",
@@ -122,7 +158,7 @@ export const ar: SiteContent = {
         tile: "bg-bone text-bone-foreground",
         title: "مواقع وصفحات هبوط.",
         text: "صفحات سريعة بُنيت لهدف واحد: تحويل زوار الإعلانات إلى رسائل وعملاء محتملين وطلبات.",
-        chips: ["مواقع شركات", "صفحات هبوط للحملات", "إعداد التتبع"],
+        chips: ["متاجر Shopify", "مواقع شركات", "صفحات هبوط للحملات", "إعداد التتبع"],
       },
       {
         icon: "dashboard",
@@ -197,7 +233,7 @@ export const ar: SiteContent = {
       {
         question: "ما الخدمات التي تقدمها وكالة ARRAY؟",
         answer:
-          "تقدم ARRAY أربع خدمات تسويق أساسية هي الاستراتيجية والمحتوى الإبداعي (بما في ذلك تصاميم وفيديوهات AI) والإعلانات المدفوعة والإنتاج المرئي (تصوير الفيديو والتصوير الفوتوغرافي والمونتاج)، إلى جانب ثلاثة مسارات للحلول الرقمية: المواقع وصفحات الهبوط، وأنظمة الأعمال، والأتمتة.",
+          "تقدم ARRAY أربع خدمات تسويق أساسية هي الاستراتيجية والمحتوى الإبداعي (بما في ذلك تصاميم وفيديوهات AI) والإعلانات المدفوعة على Meta (Facebook وInstagram) وTikTok وGoogle وYouTube وSnapchat والإنتاج المرئي (تصوير الفيديو والتصوير الفوتوغرافي والمونتاج)، إلى جانب الحلول الرقمية مثل متاجر Shopify والمواقع وصفحات الهبوط وأنظمة الأعمال وأتمتة WhatsApp Business.",
       },
       {
         question: "هل تبني ARRAY المواقع والأتمتة إلى جانب إدارة الإعلانات؟",

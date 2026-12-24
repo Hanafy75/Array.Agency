@@ -6,6 +6,7 @@ import { DigitalSection } from "./DigitalSection";
 import { FaqSection } from "./FaqSection";
 import { Hero } from "./Hero";
 import { MarketingSection } from "./MarketingSection";
+import { PlatformsFunnelSection } from "./PlatformsFunnelSection";
 import { ProcessSection } from "./ProcessSection";
 import { ResultsSection } from "./ResultsSection";
 import { ServicesStrip } from "./ServicesStrip";
@@ -36,6 +37,7 @@ export function LandingPage({ locale }: LandingPageProps) {
       <main>
         <Hero content={content} />
         <ServicesStrip content={content} />
+        <PlatformsFunnelSection content={content} />
         <ResultsSection content={content} />
         <MarketingSection content={content} />
         <DigitalSection content={content} />

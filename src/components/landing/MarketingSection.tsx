@@ -73,7 +73,7 @@ export function MarketingSection({ content }: MarketingSectionProps) {
                   {card.chips.map((chip) => (
                     <li
                       key={chip}
-                      className="rounded-full border border-foreground/20 px-3 py-1 text-xs text-foreground/85"
+                      className="rounded-full border border-current/25 bg-current/5 px-3 py-1 text-xs opacity-90"
                     >
                       {chip}
                     </li>

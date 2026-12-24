@@ -41,6 +41,45 @@ export const en: SiteContent = {
     digitalLabel: "Digital",
     digitalItems: ["Websites", "Systems", "Automation"],
   },
+  platforms: {
+    eyebrow: "Platforms & funnel",
+    titleLine1: "Every channel into",
+    titleLine2Prefix: "",
+    titleHighlight: "one system.",
+    sideText:
+      "We run ads across the platforms your buyers scroll every day, then connect every click to your store, WhatsApp, and real sales.",
+    trafficLabel: "Traffic sources",
+    trafficSources: [
+      { key: "youtube", name: "YouTube" },
+      { key: "instagram", name: "Instagram" },
+      { key: "tiktok", name: "TikTok" },
+      { key: "facebook", name: "Facebook" },
+      { key: "google", name: "Google Ads" },
+      { key: "snapchat", name: "Snapchat" },
+    ],
+    storeStage: {
+      tag: "01 · Store & Landing",
+      title: "Built to convert clicks.",
+      items: [
+        "Shopify & e-commerce stores",
+        "Campaign landing pages",
+        "Conversion tracking & pixels",
+      ],
+    },
+    conversationsStage: {
+      tag: "02 · Conversations",
+      title: "No lead left waiting.",
+      items: ["WhatsApp Business flows", "Instant lead qualification", "CRM routing & follow-ups"],
+    },
+    scaleStage: {
+      tag: "03 · Growth & Scale",
+      title: "Tracked down to the pound.",
+      conversationsLabel: "Conversations started",
+      leadsLabel: "Website leads",
+      lowestCostLabel: "Lowest cost / conversation",
+      proofLink: "See the Ads Manager proof",
+    },
+  },
   results: {
     eyebrow: "Results",
     titleLine1: "Numbers straight",
@@ -98,6 +137,7 @@ export const en: SiteContent = {
         tone: "ember",
         title: "Ads we keep adjusting.",
         text: "We launch the campaigns, watch what they bring in and move the budget to what works.",
+        chips: ["Meta", "TikTok", "Google", "Snapchat"],
       },
       {
         tag: "04 · Media production",
@@ -122,7 +162,7 @@ export const en: SiteContent = {
         tile: "bg-bone text-bone-foreground",
         title: "Websites & landing pages.",
         text: "Fast pages built around one goal: turning the visitors our ads bring into messages, leads and orders.",
-        chips: ["Company websites", "Campaign landing pages", "Tracking setup"],
+        chips: ["Shopify stores", "Company websites", "Campaign landing pages", "Tracking setup"],
       },
       {
         icon: "dashboard",
@@ -202,7 +242,7 @@ export const en: SiteContent = {
       {
         question: "What services does ARRAY Agency offer?",
         answer:
-          "ARRAY offers four core marketing services—Strategy, Creative (including AI creatives and AI videos), Paid Ads, and Media Production (video shoots, photo shoots, and editing)—alongside three digital solution tracks: Websites & Landing Pages, Business Systems, and Automation.",
+          "ARRAY offers four core marketing services—Strategy, Creative (including AI creatives and AI videos), Paid Ads across Meta (Facebook & Instagram), TikTok, Google & YouTube, and Snapchat, and Media Production (video shoots, photo shoots, and editing)—alongside digital solutions covering Shopify & e-commerce stores, websites, landing pages, business systems, and WhatsApp Business automation.",
       },
       {
         question: "Does ARRAY build websites and automation as well as running ads?",

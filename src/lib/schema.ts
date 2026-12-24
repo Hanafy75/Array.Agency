@@ -48,7 +48,13 @@ export function buildLandingSchema(content: SiteContent) {
               "@type": "Offer",
               itemOffered: { "@type": "Service", name: "Creative & AI Content" },
             },
-            { "@type": "Offer", itemOffered: { "@type": "Service", name: "Paid Ads" } },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Paid Ads (Meta, TikTok, Google & YouTube, Snapchat)",
+              },
+            },
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Media Production" } },
           ],
         },
@@ -58,10 +64,19 @@ export function buildLandingSchema(content: SiteContent) {
           itemListElement: [
             {
               "@type": "Offer",
-              itemOffered: { "@type": "Service", name: "Websites & Landing Pages" },
+              itemOffered: {
+                "@type": "Service",
+                name: "Shopify Stores, Websites & Landing Pages",
+              },
             },
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business Systems" } },
-            { "@type": "Offer", itemOffered: { "@type": "Service", name: "Automation" } },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "WhatsApp Business Automation & CRM",
+              },
+            },
           ],
         },
       ],

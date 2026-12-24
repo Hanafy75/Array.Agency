@@ -44,6 +44,22 @@ export interface TeamRole {
   readonly does: string;
 }
 
+/** Icon key for full-color traffic-source platforms. */
+export type PlatformKey = "youtube" | "instagram" | "tiktok" | "facebook" | "google" | "snapchat";
+
+/** A single traffic-source platform entry. */
+export interface PlatformItem {
+  readonly key: PlatformKey;
+  readonly name: string;
+}
+
+/** A single funnel stage card displaying title and bullet items. */
+export interface FunnelStage {
+  readonly tag: string;
+  readonly title: string;
+  readonly items: readonly string[];
+}
+
 /** A single question-and-answer pair rendered in the visible FAQ and FAQPage JSON-LD. */
 export interface FaqItem {
   readonly question: string;
@@ -89,6 +105,25 @@ export interface SiteContent {
     readonly marketingItems: readonly string[];
     readonly digitalLabel: string;
     readonly digitalItems: readonly string[];
+  };
+  readonly platforms: {
+    readonly eyebrow: string;
+    readonly titleLine1: string;
+    readonly titleLine2Prefix: string;
+    readonly titleHighlight: string;
+    readonly sideText: string;
+    readonly trafficLabel: string;
+    readonly trafficSources: readonly PlatformItem[];
+    readonly storeStage: FunnelStage;
+    readonly conversationsStage: FunnelStage;
+    readonly scaleStage: {
+      readonly tag: string;
+      readonly title: string;
+      readonly conversationsLabel: string;
+      readonly leadsLabel: string;
+      readonly lowestCostLabel: string;
+      readonly proofLink: string;
+    };
   };
   readonly results: {
     readonly eyebrow: string;
