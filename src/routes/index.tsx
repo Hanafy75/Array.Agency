@@ -6,6 +6,7 @@ import lens from "@/assets/cinema-lens.jpg.asset.json";
 import mark from "@/assets/array-logo-mark.png.asset.json";
 import wordmark from "@/assets/array-logo-wordmark.png.asset.json";
 import desk from "@/assets/studio-desk.jpg.asset.json";
+import teamLoop from "@/assets/team-table-loop.mp4.asset.json";
 import team from "@/assets/team-table.jpg.asset.json";
 import { whatsappUrl } from "@/lib/site";
 
@@ -96,6 +97,16 @@ function Index() {
             alt="The ARRAY team working around one table: filming, sketching, planning and coding"
             fetchPriority="high"
             className="absolute inset-0 -z-10 size-full object-cover object-[72%_center]"
+          />
+          <video
+            src={teamLoop.url}
+            poster={team.url}
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-hidden
+            className="absolute inset-0 -z-10 size-full object-cover object-[72%_center] motion-reduce:hidden"
           />
           <div className="absolute inset-0 -z-10 bg-linear-to-t from-background via-background/60 to-background/10 md:bg-linear-to-r md:from-background/90 md:via-background/40 md:to-transparent" />
 

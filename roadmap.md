@@ -1,1 +1,1 @@
-- [ ] Turn the top photo into a short looping background video
+- [x] Turn the top photo into a short looping background video
