@@ -86,15 +86,15 @@ export const en: SiteContent = {
     titleLine2Prefix: "from ",
     titleHighlight: "Ads Manager.",
     titleLine2Suffix: "",
-    sideText: "Ten Meta campaigns we ran for our clients, shown exactly the way Meta reports them.",
+    sideText:
+      "Selected Meta campaigns we ran for our clients, shown exactly the way Meta reports them.",
     totalsLabels: {
       conversations: "Conversations started",
       leads: "Website leads",
       lowestCost: "Lowest cost per conversation",
-      count: "Campaigns shown below",
     },
     metaCampaign: "Meta campaign",
-    showAll: "See all 10 campaigns",
+    showAll: "See more results",
     showFewer: "Show fewer",
     goals: {
       messages: {
@@ -252,7 +252,7 @@ export const en: SiteContent = {
       {
         question: "What campaign results has ARRAY Agency achieved?",
         answer:
-          "Across 10 Meta Ads Manager campaigns shown on the site, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.",
+          "Across the featured Meta Ads Manager campaigns shown on the site, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.",
       },
       {
         question: "Where is ARRAY based and which markets do you serve?",

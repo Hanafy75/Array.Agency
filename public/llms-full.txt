@@ -25,13 +25,12 @@ ARRAY Agency (also known as ARRAY, array-agency, ARRAY Marketing Agency, and و�
 2. **Business Systems**: Dashboards, booking systems, and internal tools shaped around how the business operates.
 3. **WhatsApp Business Automation**: WhatsApp Business flows, instant lead qualification, CRM routing, and automated follow-ups so no customer is left waiting.
 
-## Verified Meta Ads Manager Results (10 Campaigns)
+## Featured Verified Meta Ads Manager Results
 
 Totals:
 - Conversations started: 24,324
 - Website leads: 885
 - Lowest cost per conversation: EGP 3.89
-- Campaigns documented: 10
 
 | Goal | Count | Cost per Result | Amount Spent | People Reached |
 | --- | ---: | ---: | ---: | ---: |
@@ -77,7 +76,7 @@ ARRAY offers four core marketing services—Strategy, Creative (including AI cre
 Yes. Alongside managing Meta ad campaigns, the same team builds company websites, campaign landing pages with tracking setup, dashboards, booking and internal systems, WhatsApp automation, lead follow-ups, and CRM setups so marketing and execution work together.
 
 ### What campaign results has ARRAY Agency achieved?
-Across 10 Meta Ads Manager campaigns shown on the site, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.
+Across the featured Meta Ads Manager campaigns shown on the site, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.
 
 ### Where is ARRAY based and which markets do you serve?
 ARRAY Agency is based in Egypt and serves brands across Egypt and the MENA region in both Arabic and English.

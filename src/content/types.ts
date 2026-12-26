@@ -136,7 +136,6 @@ export interface SiteContent {
       readonly conversations: string;
       readonly leads: string;
       readonly lowestCost: string;
-      readonly count: string;
     };
     readonly metaCampaign: string;
     readonly showAll: string;

@@ -82,15 +82,14 @@ export const ar: SiteContent = {
     titleLine2Prefix: "من ",
     titleHighlight: "Ads Manager",
     titleLine2Suffix: " مباشرةً.",
-    sideText: "عشر حملات Meta أدرناها لعملائنا، معروضة تمامًا كما تُظهرها المنصة.",
+    sideText: "مجموعة مختارة من حملات Meta التي أدرناها لعملائنا، معروضة تمامًا كما تُظهرها المنصة.",
     totalsLabels: {
       conversations: "محادثة بدأت",
       leads: "عميل محتمل من الموقع",
       lowestCost: "أقل تكلفة للمحادثة",
-      count: "حملة معروضة أدناه",
     },
     metaCampaign: "حملة Meta",
-    showAll: "اعرض الحملات العشر",
+    showAll: "اعرض المزيد من النتائج",
     showFewer: "اعرض أقل",
     goals: {
       messages: {
@@ -243,7 +242,7 @@ export const ar: SiteContent = {
       {
         question: "ما النتائج التي حققتها وكالة ARRAY في حملاتها؟",
         answer:
-          "عبر 10 حملات من Meta Ads Manager معروضة في الموقع، حققت ARRAY عدد 24,324 محادثة بدأت و885 عميلًا محتملًا من الموقع، ووصلت أقل تكلفة للمحادثة إلى 3.89 جنيه.",
+          "عبر حملات Meta Ads Manager المختارة المعروضة في الموقع، حققت ARRAY عدد 24,324 محادثة بدأت و885 عميلًا محتملًا من الموقع، ووصلت أقل تكلفة للمحادثة إلى 3.89 جنيه.",
       },
       {
         question: "أين تقع وكالة ARRAY وما الأسواق التي تخدمها؟",

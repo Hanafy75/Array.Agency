@@ -1,12 +1,12 @@
 # ARRAY Agency (array-agency)
 
-> ARRAY Agency is a marketing agency based in Egypt serving brands across Egypt and MENA in English and Arabic. One integrated team handles strategy, creative content (including AI creatives and AI videos), paid ads, media production, and digital solutions (websites, business systems, and automation). Across 10 verified Meta Ads Manager campaigns, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.
+> ARRAY Agency is a marketing agency based in Egypt serving brands across Egypt and MENA in English and Arabic. One integrated team handles strategy, creative content (including AI creatives and AI videos), paid ads, media production, and digital solutions (websites, business systems, and automation). Across featured verified Meta Ads Manager campaigns, ARRAY generated 24,324 messaging conversations started and 885 website leads, with the lowest cost per conversation reaching EGP 3.89.
 
 ## Pages
 
 - [English landing page](https://array-agency.vercel.app/): Complete overview of services, verified campaign results, process, team story, and FAQ.
 - [Arabic landing page](https://array-agency.vercel.app/ar): Full RTL Arabic (simplified Modern Standard Arabic) version of the site.
-- [Full knowledge sheet](https://array-agency.vercel.app/llms-full.txt): Detailed Markdown reference including all 10 campaign metrics and FAQ answers.
+- [Full knowledge sheet](https://array-agency.vercel.app/llms-full.txt): Detailed Markdown reference including featured campaign metrics and FAQ answers.
 
 ## Core Marketing Services
 
@@ -26,7 +26,6 @@
 - 24,324 messaging conversations started
 - 885 website leads
 - EGP 3.89 lowest cost per conversation
-- 10 Meta Ads Manager campaigns documented
 
 ## Process
 

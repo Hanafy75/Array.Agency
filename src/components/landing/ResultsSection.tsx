@@ -86,7 +86,6 @@ export function ResultsSection({ content }: ResultsSectionProps) {
       label: results.totalsLabels.lowestCost,
       highlight: true,
     },
-    { value: formatInteger(resultTotals.campaignCount), label: results.totalsLabels.count },
   ];
 
   return (
@@ -108,7 +107,7 @@ export function ResultsSection({ content }: ResultsSectionProps) {
         <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">{results.sideText}</p>
       </div>
 
-      <dl className="mt-12 grid grid-cols-2 gap-y-8 border-y border-border py-8 md:grid-cols-4">
+      <dl className="mt-12 grid grid-cols-1 gap-y-8 border-y border-border py-8 sm:grid-cols-3">
         {totals.map((total) => (
           <div key={total.label} className="flex flex-col-reverse gap-1 pe-4">
             <dt className="text-sm text-muted-foreground">{total.label}</dt>
